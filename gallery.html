@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bowbird Art | Luxury Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+  <header class="gallery-topbar">
+    <a class="brand-wrap" href="index.html" aria-label="Bowbird Art home">
+      <span class="brand-mark">B</span>
+      <span class="brand-name">Bowbird Art</span>
+    </a>
+
+    <nav class="gallery-nav" aria-label="Gallery navigation">
+      <a href="index.html">Home</a>
+      <a href="gallery.html" aria-current="page">Gallery</a>
+      <a href="index.html#custom">Contact</a>
+      <a href="#collection">Process</a>
+    </nav>
+
+    <a class="nav-cta" href="contact.html">Contact Studio</a>
+  </header>
+
+  <main>
+    <section class="gallery-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Private collection</p>
+        <h1>Luxury paintings curated for statement walls.</h1>
+        <p>
+          Explore pre-made Bowbird Art pieces and reserve your favorite through WhatsApp,
+          email, or Amazon.
+        </p>
+      </div>
+      <div class="hero-preview" aria-hidden="true">
+        <div class="preview-frame preview-one"></div>
+        <div class="preview-frame preview-two"></div>
+        <div class="preview-frame preview-three"></div>
+      </div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="collection-heading">
+        <p class="eyebrow">Available works</p>
+        <h2>Trending Gallery</h2>
+      </div>
+
+      <div class="filter-row" aria-label="Painting filters">
+        <button class="filter active" type="button" data-filter="all">All</button>
+        <button class="filter" type="button" data-filter="portrait">Portrait</button>
+        <button class="filter" type="button" data-filter="abstract">Abstract</button>
+        <button class="filter" type="button" data-filter="nature">Nature</button>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="art-card" data-category="nature">
+          <div class="art-image art-aurora"></div>
+          <div class="art-info">
+            <span class="art-label">Nature</span>
+            <h3>Aurora Valley</h3>
+            <p>Layered nocturne landscape with metallic warmth and deep blue shadows.</p>
+            <div class="price-row">
+              <span>18 x 24 in</span>
+              <strong>Rs. 4,499</strong>
+            </div>
+            <button
+              class="buy-btn"
+              type="button"
+              data-title="Aurora Valley"
+              data-price="Rs. 4,499"
+              data-size="18 x 24 in"
+              data-amazon="https://www.amazon.in/s?k=Aurora+Valley+Bowbird+Art"
+            >Buy</button>
+          </div>
+        </article>
+
+        <article class="art-card" data-category="portrait">
+          <div class="art-image art-ember"></div>
+          <div class="art-info">
+            <span class="art-label">Portrait</span>
+            <h3>Ember Muse</h3>
+            <p>Warm portrait study designed for intimate corners and gift moments.</p>
+            <div class="price-row">
+              <span>16 x 20 in</span>
+              <strong>Rs. 5,999</strong>
+            </div>
+            <button
+              class="buy-btn"
+              type="button"
+              data-title="Ember Muse"
+              data-price="Rs. 5,999"
+              data-size="16 x 20 in"
+              data-amazon="https://www.amazon.in/s?k=Ember+Muse+Bowbird+Art"
+            >Buy</button>
+          </div>
+        </article>
+
+        <article class="art-card" data-category="abstract">
+          <div class="art-image art-neon"></div>
+          <div class="art-info">
+            <span class="art-label">Abstract</span>
+            <h3>Neon Monsoon</h3>
+            <p>Textural abstract movement with saturated jewel tones and gallery drama.</p>
+            <div class="price-row">
+              <span>20 x 30 in</span>
+              <strong>Rs. 6,799</strong>
+            </div>
+            <button
+              class="buy-btn"
+              type="button"
+              data-title="Neon Monsoon"
+              data-price="Rs. 6,799"
+              data-size="20 x 30 in"
+              data-amazon="https://www.amazon.in/s?k=Neon+Monsoon+Bowbird+Art"
+            >Buy</button>
+          </div>
+        </article>
+
+        <article class="art-card" data-category="nature">
+          <div class="art-image art-lotus"></div>
+          <div class="art-info">
+            <span class="art-label">Limited</span>
+            <h3>Lotus After Dark</h3>
+            <p>Deep floral piece with antique gold accents and velvet-green contrast.</p>
+            <div class="price-row">
+              <span>12 x 18 in</span>
+              <strong>Rs. 3,299</strong>
+            </div>
+            <button
+              class="buy-btn"
+              type="button"
+              data-title="Lotus After Dark"
+              data-price="Rs. 3,299"
+              data-size="12 x 18 in"
+              data-amazon="https://www.amazon.in/s?k=Lotus+After+Dark+Bowbird+Art"
+            >Buy</button>
+          </div>
+        </article>
+
+        <article class="art-card" data-category="abstract">
+          <div class="art-image art-noir"></div>
+          <div class="art-info">
+            <span class="art-label">Signature</span>
+            <h3>Noir Bloom</h3>
+            <p>Dark botanical abstraction for bedrooms, salons, and quiet luxury spaces.</p>
+            <div class="price-row">
+              <span>24 x 24 in</span>
+              <strong>Rs. 7,499</strong>
+            </div>
+            <button
+              class="buy-btn"
+              type="button"
+              data-title="Noir Bloom"
+              data-price="Rs. 7,499"
+              data-size="24 x 24 in"
+              data-amazon="https://www.amazon.in/s?k=Noir+Bloom+Bowbird+Art"
+            >Buy</button>
+          </div>
+        </article>
+
+        <article class="art-card" data-category="portrait">
+          <div class="art-image art-gold"></div>
+          <div class="art-info">
+            <span class="art-label">Gift</span>
+            <h3>Gold Hour Face</h3>
+            <p>Minimal portrait mood piece with luminous face light and muted depth.</p>
+            <div class="price-row">
+              <span>14 x 18 in</span>
+              <strong>Rs. 4,999</strong>
+            </div>
+            <button
+              class="buy-btn"
+              type="button"
+              data-title="Gold Hour Face"
+              data-price="Rs. 4,999"
+              data-size="14 x 18 in"
+              data-amazon="https://www.amazon.in/s?k=Gold+Hour+Face+Bowbird+Art"
+            >Buy</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="buyModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close order options">x</button>
+      <p class="eyebrow">Choose platform</p>
+      <h2 id="modalTitle">Reserve Artwork</h2>
+      <p class="selected-art" id="selectedArt">Selected painting</p>
+
+      <div class="platform-grid">
+        <a class="platform-card" id="whatsappLink" href="#" target="_blank" rel="noopener">
+          <span class="platform-icon whatsapp-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M20.5 3.5A11.9 11.9 0 0 0 12.1 0C5.5 0 .2 5.35.2 11.93c0 2.1.55 4.16 1.6 5.97L0 24l6.25-1.64a11.9 11.9 0 0 0 5.83 1.49h.01c6.58 0 11.93-5.35 11.93-11.93 0-3.19-1.25-6.18-3.52-8.42Zm-8.41 18.33a9.9 9.9 0 0 1-5.06-1.38l-.36-.21-3.71.97.99-3.62-.23-.37a9.86 9.86 0 0 1-1.51-5.29c0-5.45 4.43-9.89 9.88-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.45-4.44 9.9-9.89 9.9Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+          </span>
+          <strong>WhatsApp</strong>
+          <span>Send a direct order message.</span>
+        </a>
+
+        <a class="platform-card" id="emailLink" href="#">
+          <span class="platform-icon email-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3.75 5h16.5A1.75 1.75 0 0 1 22 6.75v10.5A1.75 1.75 0 0 1 20.25 19H3.75A1.75 1.75 0 0 1 2 17.25V6.75A1.75 1.75 0 0 1 3.75 5Zm.45 2.1 7.8 5.3 7.8-5.3a.5.5 0 0 0-.35-.1H4.55a.5.5 0 0 0-.35.1Zm15.8 1.83-7.44 5.05a1 1 0 0 1-1.12 0L4 8.93V17h16V8.93Z"/></svg>
+          </span>
+          <strong>Email</strong>
+          <span>Open an email order draft.</span>
+        </a>
+
+        <a class="platform-card" id="amazonLink" href="#" target="_blank" rel="noopener">
+          <span class="platform-icon amazon-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M14.9 18.44c-2.2 1.63-5.39 2.5-8.13 2.5-3.84 0-7.3-1.42-9.92-3.78-.21-.19-.02-.45.23-.3 2.83 1.65 6.32 2.65 9.93 2.65 2.44 0 5.13-.51 7.6-1.55.37-.16.68.24.29.48Zm.92-1.05c-.28-.36-1.86-.17-2.57-.09-.21.03-.25-.16-.05-.3 1.28-.9 3.38-.64 3.63-.34.25.31-.07 2.43-1.27 3.44-.18.15-.36.07-.28-.13.27-.66.9-2.11.54-2.58ZM12.31 4.73c.87 0 1.62.09 2.25.34.61.24 1.11.63 1.5 1.18.35.5.53 1.24.53 2.22v5.05c0 .38.05.69.15.92.1.23.27.48.5.74.08.12.08.23-.01.31-.49.42-1.36 1.17-1.84 1.58-.11.09-.25.1-.39.03-.55-.46-.65-.67-.95-1.1-.9.92-1.54 1.2-2.71 1.2-1.38 0-2.46-.43-3.22-1.28-.76-.86-1.14-2.04-1.14-3.54 0-1.17.25-2.17.75-2.99.5-.82 1.21-1.46 2.13-1.9.8-.39 1.86-.59 3.17-.59h.59v-.42c0-.78-.13-1.32-.39-1.63-.26-.31-.75-.46-1.47-.46-.52 0-.94.13-1.24.39-.31.26-.5.63-.57 1.11-.04.24-.16.36-.37.35L7.44 5.95c-.19-.04-.29-.16-.26-.36.24-1.27.77-2.22 1.6-2.85.82-.64 1.92-.96 3.31-.96h.22Zm1.31 8.5V9.94h-.49c-.87 0-1.51.2-1.91.6-.4.4-.6 1.03-.6 1.89 0 .65.13 1.15.4 1.5.27.35.66.53 1.17.53.38 0 .73-.11 1.05-.34.32-.23.53-.53.62-.9Z"/></svg>
+          </span>
+          <strong>Amazon</strong>
+          <span>Open the product listing.</span>
+        </a>
+      </div>
+    </section>
+  </div>
+  <footer class="footer" id="contact">
+    <div class="footer-grid">
+      <div class="footer-col brand-col">
+        <div class="footer-logo-row">
+          <span class="footer-logo">B</span>
+          <span class="footer-brand-name">Bowbird Art</span>
+        </div>
+        <p class="footer-desc">Luxury handmade paintings, heirloom commissions, and pre-made statement pieces for personal spaces.</p>
+        <div class="footer-social-row">
+          <a href="#" aria-label="Instagram" class="footer-social">
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" fill="#d8b46a"/>
+              <rect x="7.2" y="7.2" width="9.6" height="9.6" rx="2.8" fill="none" stroke="#13201F" stroke-width="1.7"/>
+              <circle cx="12" cy="12" r="2.25" fill="none" stroke="#13201F" stroke-width="1.7"/>
+              <circle cx="15" cy="9" r="0.9" fill="#d8b46a"/>
+            </svg>
+          </a>
+            <a href="#" aria-label="Facebook" class="footer-social">
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" fill="#d8b46a"/>
+                <path d="M13.35 18v-5.1h1.7l.3-2.15h-2V9.38c0-.62.18-1.04 1.06-1.04h1.08V6.42c-.52-.06-1.04-.09-1.56-.09-1.55 0-2.62.95-2.62 2.68v1.74H9.55v2.15h1.76V18h2.04Z" fill="#13201F"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="X" class="footer-social">
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" fill="#d8b46a"/>
+                <path d="M8.2 6.9h2.28l2.1 2.94 2.52-2.94h1.78l-3.5 4.08 3.82 5.32h-2.28l-2.36-3.3-2.84 3.3H7.95l3.8-4.42L8.2 6.9Zm1.72 1.14 5.57 7.12h.58l-5.58-7.12h-.57Z" fill="#13201F"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="footer-social">
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" fill="#d8b46a"/>
+                <path d="M8.2 10.2h2.05V17H8.2v-6.8Zm1.04-3.3c.66 0 1.14.47 1.14 1.08 0 .62-.48 1.09-1.15 1.09-.66 0-1.13-.47-1.13-1.09 0-.61.47-1.08 1.14-1.08Zm2.38 3.3h1.96v.93h.03c.27-.51.94-1.07 1.94-1.07 2.07 0 2.45 1.36 2.45 3.13V17h-2.04v-3.38c0-.8-.01-1.84-1.12-1.84-1.13 0-1.3.88-1.3 1.79V17h-2.02v-6.8Z" fill="#13201F"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="Pinterest" class="footer-social">
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" fill="#d8b46a  "/>
+                <path d="M12.12 6.4c-2.75 0-4.25 1.85-4.25 3.85 0 1.05.58 2.35 1.5 2.77.14.07.22.04.25-.1l.22-.88c.03-.11.02-.17-.07-.27-.3-.36-.55-.99-.55-1.6 0-1.57 1.2-3.08 3.25-3.08 1.77 0 3.01 1.2 3.01 2.92 0 1.95-.98 3.3-2.25 3.3-.7 0-1.23-.58-1.06-1.3.2-.86.6-1.78.6-2.4 0-.55-.3-1.01-.91-1.01-.72 0-1.3.74-1.3 1.74 0 .64.22 1.07.22 1.07l-.87 3.66c-.15.65-.09 1.56-.02 2.16.04.25.35.34.5.12.32-.48.7-1.18.86-1.8l.42-1.62c.31.6 1.14 1.1 2.04 1.1 2.69 0 4.62-2.47 4.62-5.54 0-2.62-2.14-4.59-5.21-4.59Z" fill="#13201F"/>
+              </svg>
+            </a>
+
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading gold">Explore</h4>
+        <a href="#home">Home</a>
+        <a href="gallery.html">Trending Paintings</a>
+        <a href="#custom">Custom Orders</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading gold">Studio</h4>
+        <a href="#process">Commission Process</a>
+        <a href="#contact">Contact Studio</a>
+        <a href="gallery.html">Available Pieces</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading gold">Get in Touch</h4>
+        <a class="footer-whatsapp" href="https://wa.me/910000000000" target="_blank" rel="noopener"><span class="footer-icon"></span> WhatsApp</a>
+        <a class="footer-email" href="mailto:bowbirdart@gmail.com"><span class="footer-icon"></span> bowbirdart@gmail.com</a>
+        <span class="footer-contact-note">Custom requests are usually reviewed within 24 hours.</span>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom-row">
+      <span class="footer-copyright">Copyright 2026 Bowbird Art. Crafted for collectors, gifts, and quiet walls with a story.</span>
+      <div class="footer-links">
+        <a href="gallery.html">Gallery</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms & Condition</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
+  
